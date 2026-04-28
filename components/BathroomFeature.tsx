@@ -1,3 +1,6 @@
+import Image from 'next/image'
+import FaucetPhoto from '@/assets/supply-KQjCViNFoCU-unsplash.jpg'
+
 const checklistItems = [
   'Ny rørføring og tilkoblinger',
   'Installasjon av dusj, badekar og toalett',
@@ -5,13 +8,6 @@ const checklistItems = [
   'Membran og vanntetting',
   'Tilpasning til eksisterende systemer',
   'Ryddig utførelse i samarbeid med andre håndverkere',
-]
-
-const stats = [
-  { value: '25+', label: 'Års VVS-erfaring' },
-  { value: '1998', label: 'Etablert' },
-  { value: 'Voll', label: 'Lokalt forankret' },
-  { value: 'Direkte', label: 'Kontakt med Arild' },
 ]
 
 export default function BathroomFeature() {
@@ -62,16 +58,15 @@ export default function BathroomFeature() {
             </a>
           </div>
 
-          <div className="grid grid-cols-2 gap-4">
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="bg-white/8 rounded-2xl p-6 text-center border border-white/10"
-              >
-                <div className="text-3xl font-bold text-warm-400 mb-2">{stat.value}</div>
-                <div className="text-sm text-gray-400">{stat.label}</div>
-              </div>
-            ))}
+          <div className="relative rounded-2xl overflow-hidden h-72 sm:h-96 lg:h-full lg:min-h-[480px]">
+            <Image
+              src={FaucetPhoto}
+              alt="Rørleggerarbeid – kraninstallasjon"
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-navy-900/60 to-transparent" />
           </div>
         </div>
       </div>

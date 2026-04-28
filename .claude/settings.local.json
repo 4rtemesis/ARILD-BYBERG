@@ -4,7 +4,10 @@
       "PowerShell(Get-Command node, npm, npx -ErrorAction SilentlyContinue)",
       "PowerShell(Test-Path \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\"; Test-Path \"$env:APPDATA\\\\npm\\\\npm.cmd\"; ls \"C:\\\\Program Files\\\\nodejs\\\\\" -ErrorAction SilentlyContinue | Select-Object Name -First 10)",
       "PowerShell(where.exe node 2>&1; where.exe npm 2>&1; ls \"$env:ProgramFiles\" | Select-Object Name)",
-      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\" -Recurse -Exclude \".git\",\"node_modules\",\".next\" | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Sort-Object FullName)"
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\" -Recurse -Exclude \".git\",\"node_modules\",\".next\" | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Sort-Object FullName)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\\\\public\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\\\\assets\\\\0_Bathroom_Sink_3840x2160.mp4\" \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\\\\public\\\\video.mp4\" -Force)",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\\\\assets\\\\0 Bathroom Sink 1920x1080.mp4\" \"c:\\\\Users\\\\kim_c\\\\Documents\\\\GitHub\\\\ARILD-BYBERG\\\\public\\\\video.mp4\" -Force)"
     ]
   }
 }

@@ -2,13 +2,9 @@ import Header from '@/components/Header'
 import Hero from '@/components/Hero'
 import Trust from '@/components/Trust'
 import Services from '@/components/Services'
-import BathroomFeature from '@/components/BathroomFeature'
-import Emergency from '@/components/Emergency'
-import Process from '@/components/Process'
-import About from '@/components/About'
 import Contact from '@/components/Contact'
+import Info from '@/components/Info'
 import Footer from '@/components/Footer'
-import MobileCallButton from '@/components/MobileCallButton'
 
 export default function Home() {
   return (
@@ -18,14 +14,10 @@ export default function Home() {
         <Hero />
         <Trust />
         <Services />
-        <BathroomFeature />
-        <Emergency />
-        <Process />
-        <About />
         <Contact />
+        <Info />
       </main>
       <Footer />
-      <MobileCallButton />
     </>
   )
 }
